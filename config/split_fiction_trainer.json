@@ -1,0 +1,7 @@
+{
+  "package": "split-fiction-trainer",
+  "target": "Split Fiction",
+  "version": "v1.1.4",
+  "arch": "x86_64",
+  "salt": "f3fcb0"
+}
